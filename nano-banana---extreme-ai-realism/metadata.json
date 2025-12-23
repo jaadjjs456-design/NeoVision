@@ -1,0 +1,7 @@
+{
+  "name": "Nano Banana - Extreme AI Realism",
+  "description": "High-end AI image generation using the Nano Banana Gemini engine for stunning photorealistic results.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
